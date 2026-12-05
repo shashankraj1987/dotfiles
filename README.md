@@ -495,4 +495,4 @@ The Windows bootstrap replaces the user PowerShell profile with a small loader t
 
 ## zsh Profile
 
-The Linux bootstrap installs Oh My Zsh and appends a marker-delimited block to `~/.zshrc` that sources `profile.zsh`. `profile.zsh` sources `.my_config.zsh` — the base zsh options, aliases, completion, and keybindings — then adds eza, zoxide, and fzf integration when those tools are installed. Windows installs Oh My Posh and loads its tracked theme from `profile.ps1`.
+The Linux bootstrap installs Oh My Zsh and appends a marker-delimited block to `~/.zshrc` that sources `profile.zsh`. `profile.zsh` sources `.my_config.zsh` — the base zsh options, aliases, completion, and keybindings — then adds eza and fzf integration when those tools are installed. Bootstrap also adds zoxide initialization to the shell that launched it: `~/.bashrc`, `~/.zshrc`, or `~/.config/fish/config.fish`. Windows installs Oh My Posh and loads its tracked theme from `profile.ps1`.

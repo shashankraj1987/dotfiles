@@ -28,5 +28,3 @@ if command -v eza > /dev/null; then
     alias la='eza -a --icons --group-directories-first'
     alias lt='eza --tree --level=2 --icons'
 fi
-
-command -v zoxide > /dev/null && eval "$(zoxide init zsh)"

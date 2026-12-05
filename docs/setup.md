@@ -71,7 +71,7 @@ The `zsh` step installs `zsh` and [Oh My Zsh](https://ohmyz.sh) first if either 
 
 Re-running the bootstrap replaces only the content between those markers, so Oh My Zsh and any other existing `~/.zshrc` content is left alone (a timestamped backup is taken before the first edit and before any content change).
 
-`profile.zsh` loads Oh My Zsh if `~/.zshrc` has not already loaded it, then sources `.my_config.zsh` (the base zsh options, aliases, completion, and keybindings) and adds eza-based `ls`/`ll`/`la`/`lt`, zoxide, and fzf's default-command env vars when those tools are installed. Oh My Zsh supplies the Linux prompt.
+`profile.zsh` loads Oh My Zsh if `~/.zshrc` has not already loaded it, then sources `.my_config.zsh` (the base zsh options, aliases, completion, and keybindings) and adds eza-based `ls`/`ll`/`la`/`lt` and fzf's default-command env vars when those tools are installed. A separate bootstrap step adds zoxide initialization to the startup file for the shell that launched it: `~/.bashrc`, `~/.zshrc`, or `~/.config/fish/config.fish`. Oh My Zsh supplies the Linux prompt.
 
 ### Linux Config Parity
 

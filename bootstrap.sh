@@ -41,6 +41,7 @@ write_step "Detected package manager: $PKG_MANAGER"
 
 source "$INSTALLER_ROOT/packages.sh"
 source "$INSTALLER_ROOT/zsh.sh"
+source "$INSTALLER_ROOT/zoxide.sh"
 source "$INSTALLER_ROOT/git.sh"
 source "$INSTALLER_ROOT/systemd-logind.sh"
 

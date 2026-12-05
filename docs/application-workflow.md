@@ -113,8 +113,9 @@ Package-manager indexes are refreshed before Linux package installation. With
   `profile.zsh`. On reruns, only the managed block is replaced; other content
   is preserved. When replacing an existing managed block, the file is backed
   up first; an initial append to an unmarked `.zshrc` does not create a backup.
-- The profile loads `.my_config.zsh`, sets up FZF defaults, configures eza
-  aliases, and initializes zoxide and Oh My Posh when those commands exist.
+- The profile loads `.my_config.zsh`, sets up FZF defaults, and configures eza
+  aliases when those commands exist. A separate step adds zoxide initialization
+  to the startup file of the shell that launched bootstrap (bash, zsh, or fish).
 
 The tracked shell configuration also supplies command aliases/functions,
 history and completion behavior, key bindings, and a shared prompt theme.
